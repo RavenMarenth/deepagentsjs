@@ -1,5 +1,12 @@
 # deepagents-acp
 
+## 0.1.48
+
+### Patch Changes
+
+- Updated dependencies [`d0e965e`]:
+  - deepagents@1.17.4
+
 ## 0.1.47
 
 ### Patch Changes

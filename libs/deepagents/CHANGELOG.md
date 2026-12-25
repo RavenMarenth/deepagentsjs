@@ -1,5 +1,11 @@
 # deepagents
 
+## 1.17.4
+
+### Patch Changes
+
+- Resolve supporting-file paths relative to `SKILL.md` and only recommend script execution for execute-capable backends.
+
 ## 1.17.3
 
 ### Patch Changes
